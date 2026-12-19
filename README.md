@@ -1,6 +1,6 @@
 # ScrapyardApp
 
-Konsollbasert Java-applikasjon laget som individuell eksamen i emnet **PGR112 Objektorientert programmering** ved Høyskolen Kristiania, juni 2025.
+Konsollbasert Java-applikasjon laget som individuelt prosjekt i emnet **PGR112 Objektorientert programmering** ved Høyskolen Kristiania, juni 2025.
 
 Appen holder oversikt over kjøretøy på et vraktomt («scrapyard»). Kjøretøy leses inn fra en tekstfil, lagres i en database, og kan deretter utforskes, filtreres og eksporteres via en menydrevet kommandolinje.
 
@@ -28,7 +28,7 @@ Appen holder oversikt over kjøretøy på et vraktomt («scrapyard»). Kjøretø
 
 ## Kjøre prosjektet lokalt
 
-Krever en lokal MySQL-database satt opp med `scrapyard.sql`. Databasetilkoblingen i `VehicleRepository` bruker lokale utviklings-credentials (localhost, `root`/`root`) — dette var kun ment for lokal kjøring under eksamen, ikke for reell bruk.
+Krever en lokal MySQL-database satt opp med `scrapyard.sql`. Databasetilkoblingen i `VehicleRepository` bruker lokale utviklings-credentials (localhost, `root`/`root`) — dette var kun ment for lokal kjøring under utviklingen, ikke for reell bruk.
 
 ```bash
 # Sett opp databasen
@@ -39,4 +39,4 @@ Prosjektet ble utviklet i IntelliJ IDEA med MySQL Connector/J lagt til som prosj
 
 ## Kontekst
 
-Eksamensbesvarelsen ble levert individuelt.
+Prosjektet ble laget individuelt.
